@@ -1,0 +1,265 @@
+#screen {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    overflow: hidden;
+    container-type: inline-size;
+  }
+
+#game {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  } 
+  
+#baggrund{
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-image: url(../assets/SVG/baggrund.svg);
+    background-size: cover;
+}
+
+#game_elements {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+#alien_container,
+#alien_container1 {
+    position: absolute;
+    width: 6%;
+    aspect-ratio: 4.2/7;
+  }
+  
+#alien{
+    width: 100%;
+    height: 100%;
+    background-image: url(../assets/SVG/alien2.svg);
+    background-size: cover;
+  }
+
+#alien1{
+   width: 100%;
+    height: 100%;
+    background-image: url(../assets/SVG/alien3.svg);
+    background-size: cover;
+}
+
+
+#ko_container,
+#ko_container1 {
+    position: absolute;
+    width: 7%;
+    aspect-ratio: 7/8;
+  }
+  
+#ko {
+    width: 100%;
+    height: 100%;
+    background-image: url(../assets/SVG/ko.svg);
+    background-size: cover;
+  }
+#ko1 {
+    width: 100%;
+    height: 100%;
+    background-image: url(../assets/SVG/ko1.svg);
+    background-size: cover;
+  }
+
+
+#game_foreground {
+    position: absolute;
+    top: 80%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    background-image: url(../assets/SVG/gras.svg);
+    background-size: 100%;
+    pointer-events: none;
+  }
+
+#game_ui {
+    position: absolute;
+    top: 0%;
+    left: 0%;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+
+#score_board {
+  position: absolute;
+  top: 0%;
+  right: -2%;
+  width: 18%;
+  aspect-ratio: 1/0.8;
+  background-image: url(../assets/SVG/score_board.svg);
+  background-size: cover;
+}  
+
+#point {
+    font-size: 2.3cqi;
+    font-family:Arial, Helvetica, sans-serif;
+    font-weight: 650;
+    color:rgb(8, 122, 180);
+    position: absolute;
+    top: 23.5%;
+    right: 21%;
+    text-align: center;
+}
+
+/* #energi_board {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 110%;
+  height: 10%;
+  background-image: url(../assets/SVG/hjerte_liv.svg);
+  background-size: cover;
+} */
+
+/* #liv {
+  font-size: 5cqi;
+  font-family: monospace;
+  font-weight: 500;
+  color: rgb(187, 229, 245);
+  position: absolute;
+  top: 11%;
+  right: 3.5%;
+  text-align: center;
+} */
+
+#heart1,
+#heart2,
+#heart3 {
+  position: absolute;
+  top: 12%;
+  width: 3%;
+  aspect-ratio: 82/70.1;
+  background-image: url(../assets/SVG/hjerte_liv.svg);
+  background-size: cover;
+}
+#heart1 {
+  left: 89%;
+}
+#heart2 {
+  left: 92.5%;
+}
+#heart3 {
+  left: 96%;
+}
+
+#time_container{
+    position: absolute;
+    top: 30%;
+    right: 0;
+    width: 2.5vw;
+    height: 20vw;
+    background-color: rgb(83, 158, 250);
+}
+
+#time {
+    width: 2.5vw;
+    height: 20vw;
+    top: 5vw;
+    left: 95vw;
+    transform-origin: 100% 0%;
+    background-color: rgb(31, 72, 251);
+}
+
+#start { 
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url(../assets/SVG/startskaerm2.svg);
+  background-size: cover;
+} 
+
+#play {
+  position: absolute;
+  top: 56%;
+  left: 62%;
+  width: 14%;
+  aspect-ratio: 470/270;
+  background-image: url(../assets/SVG/play.svg);
+  background-size: cover;
+  cursor: pointer;
+}
+
+#game_over {
+  position: absolute;
+  top: 25%;
+  left: 25%;
+  width: 51.5%;
+  height: 60%;
+  background-image: url(../assets/SVG/gameover1.svg);
+  background-size: cover;
+}
+
+#spiligen_1 {
+  position: absolute;
+  top: 73%;
+  left: 43%;
+  width: 15%;
+  aspect-ratio: 1/1;
+  background-image: url(../assets/SVG/spiligen_2.svg);
+  background-size: cover;
+  cursor: pointer;
+}
+
+#level_complete {
+  position: absolute;
+  top: 25%;
+  left: 25%;
+  width: 51.5%;
+  height: 60%;
+  background-image: url(../assets/SVG/levelcomplete1.svg);
+  background-size: cover;
+}
+
+#spiligen_2 {
+  position: absolute;
+  top: 70%;
+  left: 43%;
+  width: 15%;
+  aspect-ratio: 1/1;
+  background-image: url(../assets/SVG/spiligen_1.svg);
+  background-size: cover;
+  cursor: pointer;
+}
+
+#mute_btn{
+  position:absolute;
+  top: 3%;
+  left: 1%;
+  width: 3%;
+  aspect-ratio: 1/1;
+  background-size: contain;
+}
+
+.soundOn{
+  background-image: url(../assets/SVG/sound_on.svg);
+}
+
+.soundOff{
+  background-image: url(../assets/SVG/sound_off.svg);
+}
+
+.pause {
+  animation-play-state: paused;
+}
+
+.hide {
+  display: none;
+}

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_7" data-name="Layer 7" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1366 265.59">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#radial-gradient);
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-width: 0px;
+      }
+
+      .cls-2 {
+        fill: #f3bfd8;
+      }
+
+      .cls-3 {
+        fill: #f4f097;
+      }
+
+      .cls-4 {
+        fill: #ed8e99;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="683" cy="159.7" fx="683" fy="159.7" r="491.34" gradientTransform="translate(0 -31.63) scale(1 1.05)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#577f5a"/>
+      <stop offset="1" stop-color="#466848"/>
+    </radialGradient>
+  </defs>
+  <path class="cls-1" d="M0,89.93v180.96h1366V39.54c-152,94.58-258,102.99-357,47.23C884.36,16.57,827-16.33,717,12.08c-194.32,50.18-212,126.25-378,74.7C210.25,46.79,170-12.12,0,89.93Z"/>
+  <g>
+    <ellipse class="cls-3" cx="101.23" cy="131" rx="14.82" ry="15.59"/>
+    <ellipse class="cls-4" cx="101.23" cy="115.42" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-4" cx="84.95" cy="131" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-4" cx="101.23" cy="146.59" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-4" cx="116.04" cy="131" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-4" cx="90.42" cy="119.09" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-4" cx="90.42" cy="141.92" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-4" cx="111.92" cy="141.92" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-4" cx="113.12" cy="119.09" rx="8.95" ry="9.42"/>
+    <ellipse class="cls-3" cx="101.23" cy="131" rx="9.6" ry="10.1"/>
+  </g>
+  <g>
+    <ellipse class="cls-3" cx="153.29" cy="76.58" rx="9.5" ry="10"/>
+    <ellipse class="cls-2" cx="153.29" cy="66.58" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="142.86" cy="76.58" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="153.29" cy="86.57" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="162.79" cy="76.58" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="146.36" cy="68.94" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="146.36" cy="83.58" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="160.15" cy="83.58" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="160.92" cy="68.94" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-3" cx="153.29" cy="76.58" rx="6.16" ry="6.48"/>
+  </g>
+  <g>
+    <ellipse class="cls-3" cx="167.21" cy="130.91" rx="7.45" ry="7.83"/>
+    <ellipse class="cls-2" cx="167.21" cy="123.07" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-2" cx="159.03" cy="130.91" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-2" cx="167.21" cy="138.74" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-2" cx="174.65" cy="130.91" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-2" cx="161.77" cy="124.92" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-2" cx="161.77" cy="136.4" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-2" cx="172.58" cy="136.4" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-2" cx="173.19" cy="124.92" rx="4.5" ry="4.74"/>
+    <ellipse class="cls-3" cx="167.21" cy="130.91" rx="4.83" ry="5.08"/>
+  </g>
+  <g>
+    <ellipse class="cls-3" cx="1341.6" cy="149.95" rx="6.37" ry="6.7"/>
+    <ellipse class="cls-4" cx="1341.6" cy="143.25" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="1334.61" cy="149.95" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="1341.6" cy="156.65" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="1347.97" cy="149.95" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="1336.96" cy="144.83" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="1336.96" cy="154.64" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="1346.2" cy="154.64" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="1346.72" cy="144.83" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-3" cx="1341.6" cy="149.95" rx="4.13" ry="4.34"/>
+  </g>
+  <g>
+    <ellipse class="cls-3" cx="1306.62" cy="137.79" rx="9.5" ry="10"/>
+    <ellipse class="cls-2" cx="1306.62" cy="127.8" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="1296.18" cy="137.79" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="1306.62" cy="147.79" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="1316.12" cy="137.79" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="1299.69" cy="130.15" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="1299.69" cy="144.79" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="1313.47" cy="144.79" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="1314.25" cy="130.15" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-3" cx="1306.62" cy="137.79" rx="6.16" ry="6.48"/>
+  </g>
+  <g>
+    <ellipse class="cls-3" cx="798.06" cy="70.74" rx="9.5" ry="10"/>
+    <ellipse class="cls-2" cx="798.06" cy="60.74" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="787.62" cy="70.74" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="798.06" cy="80.73" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="807.56" cy="70.74" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="791.13" cy="63.1" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="791.13" cy="77.74" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="804.92" cy="77.74" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-2" cx="805.69" cy="63.1" rx="5.74" ry="6.04"/>
+    <ellipse class="cls-3" cx="798.06" cy="70.74" rx="6.16" ry="6.48"/>
+  </g>
+  <g>
+    <ellipse class="cls-3" cx="839.6" cy="101.22" rx="6.37" ry="6.7"/>
+    <ellipse class="cls-4" cx="839.6" cy="94.52" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="832.61" cy="101.22" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="839.6" cy="107.91" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="845.97" cy="101.22" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="834.96" cy="96.09" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="834.96" cy="105.91" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="844.2" cy="105.91" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-4" cx="844.71" cy="96.09" rx="3.85" ry="4.05"/>
+    <ellipse class="cls-3" cx="839.6" cy="101.22" rx="4.13" ry="4.34"/>
+  </g>
+</svg>

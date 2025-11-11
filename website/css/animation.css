@@ -1,0 +1,115 @@
+.fald {
+    animation-name: fald_kf;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+    animation-timing-function: linear;
+  }
+  
+@keyframes fald_kf {
+    from {
+      translate: 0 0%;
+    }
+    to {
+      translate: 0 790%;
+    }
+  }
+
+.faldpos1{
+    top: -20%;
+    left: 10%;
+ }
+
+.faldpos2{ 
+    top: -20%;
+    left: 25%;
+ }
+
+.faldpos3{
+    top: -20%;
+    left: 32%;
+ }
+
+.faldpos4{
+    top: -20%;
+    left: 54%;
+ }
+ .faldpos5{
+    top: -20%;
+    left: 67%;
+ }
+
+.faldpos6{
+    top: -25%;
+    left: 73%;
+ }
+
+ .faldpos7{
+    top: -20%;
+    left: 82%;
+ }
+
+.forsvind {
+  animation: forsvind 2s 1 both;
+ } 
+
+@keyframes forsvind {
+  from {
+    opacity: 1;
+    rotate: 0deg;
+    scale: 1;
+  }
+  to {
+    opacity: 0;
+    rotate: 720deg;
+    scale: 0;
+  }
+}
+
+.zoom_out{
+    animation-name: zoom_out_kf;
+    animation-duration: 2s;
+   }
+  
+  @keyframes zoom_out_kf{
+    from{scale: 1;
+    translate: 0 0%;}
+    to {scale:0;
+    translate: 0 -100%;}
+  }
+
+.timer {
+    animation-name: timer_kf;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-fill-mode: forwards;
+}
+
+@keyframes timer_kf {
+    0%{
+        clip-path: inset(0% 0 0 0);
+    }
+    100% {
+        clip-path: inset(100% 0 0 0);
+    }
+}  
+.frys {
+    animation-play-state: paused;
+  }
+
+.delay1 {
+    animation-delay: 0s;
+  }
+.delay2 {
+    animation-delay: 1s;
+  }
+.delay3 {
+    animation-delay: 2s;
+  } 
+   
+.speed1 {
+    animation-duration: 3s;
+  }
+.speed2 {
+    animation-duration: 4s;
+  }  
+

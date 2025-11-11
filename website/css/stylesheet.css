@@ -1,0 +1,26 @@
+main{
+    margin: 5%;
+}
+nav {
+    list-style-type: none;
+    text-align: center
+}  
+li{display: inline-block;
+    margin: 2%;
+    padding-right: 4%;
+    line-height: 130%;
+}
+h1{
+    text-align: center;
+}
+footer{
+    text-align: center;
+}
+
+.grid1_1_1_1{ 
+    display: grid; grid-template-columns: 1fr 1fr 1fr 1fr; gap: 3em;
+}
+
+.grid1_1{
+    display: grid; grid-template-columns: 1fr 1fr; gap: 1em;
+}
